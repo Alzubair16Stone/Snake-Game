@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <h1>SNAKE</h1>
+        <div class="score-board">
+            <div>Score: <span id="score">0</span></div>
+            <div>High Score: <span id="highScore">0</span></div>
+        </div>
+        <div class="speed-controls">
+            <button class="speed-btn" onclick="setSpeed(200)">Slow</button>
+            <button class="speed-btn active" onclick="setSpeed(140)">Normal</button>
+            <button class="speed-btn" onclick="setSpeed(80)">Fast</button>
+        </div>
+        <div style="position: relative;">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="game-over-overlay" id="gameOverOverlay">
+                <h2>GAME OVER</h2>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <button class="restart-btn" onclick="restartGame()">Play Again</button>
+            </div>
+        </div>
+        <div class="controls">Use Arrow Keys or WASD to move</div>
+    </div>
+
+    <script src="./main.js">
+    </script>
+</body>
+
+</html>
